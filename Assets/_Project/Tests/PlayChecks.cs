@@ -57,6 +57,13 @@ namespace Silencio
                 yield return null;
                 op = FindFirstObjectByType<Operation>();
                 Check(op.Number == level && op.View == ScreenMode.Playing,"nivel");
+                if (level == 1)
+                {
+                    var sight = op.Guards[0].GetComponent<SightCone>();
+                    Check(sight.Sees(new Vector2(6,3), Vector2.right, new Vector2(7,3)), "visión directa");
+                    Check(!sight.Sees(new Vector2(6,3), Vector2.right, new Vector2(11,3)), "muro bloquea visión");
+                    Check(!sight.Sees(new Vector2(6,3), Vector2.right, new Vector2(5,3)), "espalda");
+                }
                 op.Show(ScreenMode.Paused);
                 float elapsed = op.Run.Elapsed;
                 yield return new WaitForSecondsRealtime(.1f);

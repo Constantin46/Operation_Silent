@@ -24,6 +24,7 @@ namespace Silencio
         public Device Target { get; private set; }
         public Records History { get; private set; }
         public int Score { get; private set; }
+        public bool MapOnLeft => lens.WorldToViewportPoint(Agent.transform.position).x > .76f;
         public string Message { get; private set; }
         public event Action ViewChanged;
         ScreenMode back;
@@ -38,7 +39,7 @@ namespace Silencio
         void Awake()
         {
             Time.timeScale = 1;
-            Number = SceneManager.GetActiveScene().buildIndex;
+            Number = gameObject.scene.buildIndex;
             SoundRack.StartAudio();
             lens = new GameObject("Cámara principal", typeof(Camera), typeof(AudioListener)).GetComponent<Camera>();
             lens.tag = "MainCamera";
@@ -220,7 +221,7 @@ namespace Silencio
             float w = Mathf.Min(Data.width*.5f, h*lens.aspect);
             Vector3 p = Agent.transform.position;
             p.x = Mathf.Clamp(p.x, w-.6f, Data.width-w+.6f);
-            p.y = Mathf.Clamp(p.y+0.35f, h-.9f, Data.height-h+.9f);
+            p.y = Mathf.Clamp(p.y+0.35f, h-1.6f, Data.height-h+1.9f);
             p.z = -10;
             lens.transform.position = instant ? p : Vector3.Lerp(lens.transform.position, p, 1-Mathf.Exp(-9*Time.deltaTime));
         }

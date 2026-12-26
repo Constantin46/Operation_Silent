@@ -166,7 +166,7 @@ namespace Silencio
             tex.filterMode = FilterMode.Point;
             tex.wrapMode = TextureWrapMode.Clamp;
             tex.SetPixels32(p.Pixels);
-            tex.Apply(false, true);
+            tex.Apply(false, false);
             Sprite sprite = Sprite.Create(tex, new Rect(0,0,p.W,p.H), Vector2.one*.5f, 16, 0, SpriteMeshType.FullRect);
             sprite.name = name;
             owned.Add(sprite); owned.Add(tex);

@@ -1,7 +1,7 @@
 # Operación Silencio: documento de diseño del juego
 
-**Hito 1: concepto**  
-**Estado del documento:** primera versión del diseño. Las decisiones y los valores propuestos podrán ajustarse durante el desarrollo.
+**Hito 2: prototipo en desarrollo**  
+**Estado del documento:** diseño del prototipo, pendiente de verificación en Unity 6.3. Las decisiones y los valores propuestos podrán ajustarse durante el desarrollo.
 
 ## 1. Ficha del juego
 
@@ -12,7 +12,7 @@
 | Género | Sigilo y resolución de situaciones sencillas |
 | Dimensiones | 2D top-down |
 | Plataforma | Windows |
-| Motor | Unity 6 |
+| Motor | Unity 6.3 |
 | Pipeline de renderizado | URP, utilizando la plantilla Universal 2D |
 | Jugadores | Un jugador |
 | Público objetivo | Público adolescente y adulto interesado en juegos de sigilo |
@@ -173,13 +173,32 @@ En el último nivel, el jugador tendrá que alcanzar un interruptor para desacti
 
 Como valores iniciales se propone una velocidad del personaje de 3 unidades por segundo y una velocidad de patrulla de 1,5 unidades por segundo. Se modificarán si las pruebas muestran que dificultan demasiado el juego.
 
+## 6. Controles
+
+| Acción | Entrada |
+|---|---|
+| Movimiento en ocho direcciones | WASD o flechas |
+| Interacción más cercana, entrar o salir de un escondite | E |
+| Pausa, reanudar y volver desde opciones | Esc |
+| Botones, selector de modo y volumen | Ratón |
+
+### Variantes y rejugabilidad del prototipo
+
+El modo normal mide el tiempo sin imponer límite. En el informe de misión se puede activar el contrarreloj de 180 segundos por nivel. Quedarse sin tiempo en ese modo también provoca una derrota. La pausa y los resultados detienen el reloj. El interruptor del centro de control desactiva la cámara y abre una barrera antes de los documentos.
+
+El marcador local conserva cinco tiempos de victoria por nivel, con la puntuación como desempate. Se registran intentos, victorias, derrotas por detección o por tiempo y máxima puntuación. Cada victoria concede 1000 puntos, más 10 por segundo completo que reste respecto a los 180 iniciales, con un mínimo de cero segundos, y 500 si no hubo sospechas. Los retos son Veloz (hasta dos minutos), Fantasma (sin sospechas) y Experto (ambos en un mismo intento).
+
 ## 13. Recursos de terceros
 
--
+El prototipo utiliza Unity 6.3, URP 2D, Input System y la fuente integrada del motor. No se han importado packs externos en esta versión. Los recursos provisionales deberán sustituirse antes de la entrega de clase.
 
 ## 14. Declaración de uso de IA
 
 He utilizado ChatGPT como apoyo para organizar el contenido del GDD según la plantilla y revisar la ortografía, la gramática y la claridad del texto. La ayuda recibida en este hito se ha centrado en la claridad de la informacion enviada al agente.
+
+### Prototipo técnico
+
+He utilizado ChatGPT/Codex para generar la implementación inicial de los sistemas de juego, configurar escenas y niveles, preparar herramientas de compilación y pruebas y redactar documentación. Se han corregido incompatibilidades de tipos en la interfaz, trayectos de guardias y la colocación de la radio. Los gráficos geométricos, la interfaz y el audio sintetizado de esta rama también son provisionales y se han creado por código con asistencia de IA. Deben sustituirse para la entrega académica. Quedan pendientes la revisión personal, las pruebas en el editor y la compilación real.
 
 ## 16. Diario de desarrollo
 
@@ -210,3 +229,9 @@ Crear una escena de prueba con un personaje, una pared, un guardia, un escondite
 **Registro en Git**
 
 Añadir esta documentación al repositorio y realizar el commit.
+
+### 2026-12-26: prototipo de infiltración
+
+Se han preparado las cuatro escenas y sus datos, las interacciones con E, la detección acumulada entre vigilantes, la pausa, los resultados y el guardado local. La distracción recorre una ruta definida y vuelve al punto exacto en que se interrumpió la patrulla.
+
+En la comprobación externa se han ejecutado 21 casos de lógica en C# y se ha simulado un recorrido por nivel. Las rutas directas ensayadas duran aproximadamente 26, 50 y 50 segundos. Estos tiempos son de recorridos conocidos, no de jugadores nuevos. La duración objetivo de diez minutos queda por contrastar. El siguiente paso es abrir el proyecto en Unity 6.3, revisar la consola y probar controles, imagen, audio y dificultad en una build de Windows.

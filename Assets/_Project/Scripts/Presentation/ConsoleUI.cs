@@ -311,8 +311,9 @@ namespace Silencio
             Box(1288,22,286,95,Ink);
             Text(1297,31,266,30,run.Limit>0 ? "TIEMPO RESTANTE" : "TIEMPO",16,Muted,true,true);
             Text(1297,57,266,50,timeText,32,run.Limit>0 && seconds<30 ? Red : White,true,true);
-            Box(26,812,423,65,Ink);
-            Text(46,818,392,50,status,19,White,true);
+            int inventoryX = game.MapOnLeft ? 1151 : 26;
+            Box(inventoryX,812,423,65,Ink);
+            Text(inventoryX+20,818,392,50,status,19,White,true);
             if (game.Message!=null)
             {
                 Box(305,130,950,45,Ink);
@@ -330,7 +331,7 @@ namespace Silencio
         void Map()
         {
             Mission d=game.Data;
-            float k=252f/d.width, left=1308, bottom=854;
+            float k=252f/d.width, left=game.MapOnLeft ? 40 : 1308, bottom=854;
             Box(left-12,bottom-d.height*k-12,276,d.height*k+24,Ink);
             foreach (var b in d.blocks)
             {
