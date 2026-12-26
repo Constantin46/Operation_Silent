@@ -1,0 +1,372 @@
+{
+  "title": "Almacén de seguridad",
+  "objective": "Consigue la tarjeta del almacén y accede al centro de control.",
+  "hint": "La radio aparta al centinela. Refúgiate hasta que pase.",
+  "requiredItem": "card",
+  "width": 42,
+  "height": 24,
+  "spawn": {
+    "x": 2.5,
+    "y": 21
+  },
+  "limit": 180,
+  "blocks": [
+    {
+      "center": {
+        "x": 8.5,
+        "y": 15.0
+      },
+      "size": {
+        "x": 1,
+        "y": 18
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 3.5,
+        "y": 17.0
+      },
+      "size": {
+        "x": 4.0,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 6.0,
+        "y": 11.0
+      },
+      "size": {
+        "x": 4,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 3.5,
+        "y": 5.0
+      },
+      "size": {
+        "x": 3,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 15.5,
+        "y": 6.5
+      },
+      "size": {
+        "x": 1,
+        "y": 13
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 15.5,
+        "y": 16.0
+      },
+      "size": {
+        "x": 7,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 11.0,
+        "y": 9.5
+      },
+      "size": {
+        "x": 2,
+        "y": 3
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 19.5,
+        "y": 10.0
+      },
+      "size": {
+        "x": 1,
+        "y": 10
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 25.0,
+        "y": 5.5
+      },
+      "size": {
+        "x": 10,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 23.5,
+        "y": 13.0
+      },
+      "size": {
+        "x": 5,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 28.5,
+        "y": 12.0
+      },
+      "size": {
+        "x": 1,
+        "y": 12
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 21.5,
+        "y": 22.0
+      },
+      "size": {
+        "x": 9,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 33.5,
+        "y": 9.0
+      },
+      "size": {
+        "x": 1,
+        "y": 18
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 31.0,
+        "y": 10.5
+      },
+      "size": {
+        "x": 2,
+        "y": 3
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 37.0,
+        "y": 20.0
+      },
+      "size": {
+        "x": 4,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 39.5,
+        "y": 14.0
+      },
+      "size": {
+        "x": 5,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 36.5,
+        "y": 8.0
+      },
+      "size": {
+        "x": 5,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": -0.5,
+        "y": 12.0
+      },
+      "size": {
+        "x": 1,
+        "y": 26
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 42.5,
+        "y": 12.0
+      },
+      "size": {
+        "x": 1,
+        "y": 26
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 21.0,
+        "y": -0.5
+      },
+      "size": {
+        "x": 42,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 21.0,
+        "y": 24.5
+      },
+      "size": {
+        "x": 42,
+        "y": 1
+      },
+      "type": "wall"
+    }
+  ],
+  "stations": [
+    {
+      "type": "hide",
+      "position": {
+        "x": 7,
+        "y": 4
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 13.5,
+        "y": 12.5
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "radio",
+      "position": {
+        "x": 18,
+        "y": 18.5
+      },
+      "guard": 1,
+      "route": [
+        {
+          "x": 20,
+          "y": 19
+        },
+        {
+          "x": 20.5,
+          "y": 17.5
+        }
+      ]
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 16,
+        "y": 18.5
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "card",
+      "position": {
+        "x": 26.5,
+        "y": 19.5
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 30.5,
+        "y": 20
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "exit",
+      "position": {
+        "x": 40,
+        "y": 2.5
+      },
+      "guard": -1,
+      "route": []
+    }
+  ],
+  "patrols": [
+    {
+      "points": [
+        {
+          "x": 13.5,
+          "y": 3
+        },
+        {
+          "x": 13.5,
+          "y": 13
+        }
+      ],
+      "camera": false,
+      "heading": 0,
+      "sweep": 0,
+      "speed": 0.8,
+      "range": 7,
+      "angle": 76
+    },
+    {
+      "points": [
+        {
+          "x": 27,
+          "y": 19.5
+        }
+      ],
+      "camera": false,
+      "heading": 180,
+      "sweep": 11,
+      "speed": 0.95,
+      "range": 9,
+      "angle": 86
+    },
+    {
+      "points": [
+        {
+          "x": 40.5,
+          "y": 17
+        },
+        {
+          "x": 35,
+          "y": 17
+        }
+      ],
+      "camera": false,
+      "heading": 0,
+      "sweep": 0,
+      "speed": 0.8,
+      "range": 6,
+      "angle": 63
+    }
+  ]
+}

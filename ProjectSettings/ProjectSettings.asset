@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 28
+  productGUID: 6052aa6de15b4889807ceb67bff38de0
+  companyName: Constantin
+  productName: Operación Silencio
+  bundleVersion: 0.1.0
+  applicationIdentifier:
+    Standalone: es.constantin.operacionsilencio
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  defaultIsNativeResolution: 1
+  fullscreenMode: 1
+  resizableWindow: 1
+  runInBackground: 0
+  activeInputHandler: 2
+  m_ActiveColorSpace: 0
+  usePlayerLog: 1
+  m_ScriptingBackend:
+    Standalone: 0
+  scriptingBackend:
+    Standalone: 0
