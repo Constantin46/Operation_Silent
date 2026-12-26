@@ -1,0 +1,256 @@
+{
+  "title": "Patio exterior",
+  "objective": "Consigue la tarjeta de entrada y llega a la puerta.",
+  "hint": "Observa la patrulla. Usa la radio y espera en el escondite.",
+  "requiredItem": "card",
+  "width": 34,
+  "height": 20,
+  "spawn": {
+    "x": 3,
+    "y": 3
+  },
+  "limit": 180,
+  "blocks": [
+    {
+      "center": {
+        "x": 9.5,
+        "y": 7.0
+      },
+      "size": {
+        "x": 1,
+        "y": 14
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 23.5,
+        "y": 13.0
+      },
+      "size": {
+        "x": 1,
+        "y": 14
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 2.5,
+        "y": 8.5
+      },
+      "size": {
+        "x": 5,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 6.0,
+        "y": 13.0
+      },
+      "size": {
+        "x": 2,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 3.5,
+        "y": 17.0
+      },
+      "size": {
+        "x": 3,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 14.5,
+        "y": 11.0
+      },
+      "size": {
+        "x": 3,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 12.5,
+        "y": 4.5
+      },
+      "size": {
+        "x": 3,
+        "y": 3
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 21.5,
+        "y": 9.0
+      },
+      "size": {
+        "x": 3,
+        "y": 2
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 28.5,
+        "y": 5.5
+      },
+      "size": {
+        "x": 3,
+        "y": 3
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 27.0,
+        "y": 12.5
+      },
+      "size": {
+        "x": 6,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 29.0,
+        "y": 16.0
+      },
+      "size": {
+        "x": 2,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": -0.5,
+        "y": 10.0
+      },
+      "size": {
+        "x": 1,
+        "y": 22
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 34.5,
+        "y": 10.0
+      },
+      "size": {
+        "x": 1,
+        "y": 22
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 17.0,
+        "y": -0.5
+      },
+      "size": {
+        "x": 34,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 17.0,
+        "y": 20.5
+      },
+      "size": {
+        "x": 34,
+        "y": 1
+      },
+      "type": "wall"
+    }
+  ],
+  "stations": [
+    {
+      "type": "hide",
+      "position": {
+        "x": 8,
+        "y": 16
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "radio",
+      "position": {
+        "x": 11.5,
+        "y": 16
+      },
+      "guard": 0,
+      "route": [
+        {
+          "x": 18,
+          "y": 16
+        },
+        {
+          "x": 12.3,
+          "y": 16
+        }
+      ]
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 12,
+        "y": 13.5
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "card",
+      "position": {
+        "x": 21,
+        "y": 4
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "exit",
+      "position": {
+        "x": 32,
+        "y": 17
+      },
+      "guard": -1,
+      "route": []
+    }
+  ],
+  "patrols": [
+    {
+      "points": [
+        {
+          "x": 18,
+          "y": 4
+        },
+        {
+          "x": 18,
+          "y": 16
+        }
+      ],
+      "camera": false,
+      "heading": 0,
+      "sweep": 0,
+      "speed": 0.8,
+      "range": 8,
+      "angle": 82
+    }
+  ]
+}

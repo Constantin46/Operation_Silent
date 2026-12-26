@@ -1,0 +1,458 @@
+{
+  "title": "Centro de control",
+  "objective": "Desactiva la cámara, recupera los documentos y llega al punto de extracción.",
+  "hint": "Busca el panel violeta. La barrera se abre al cortar la señal.",
+  "requiredItem": "docs",
+  "width": 46,
+  "height": 26,
+  "spawn": {
+    "x": 2.5,
+    "y": 3
+  },
+  "limit": 180,
+  "blocks": [
+    {
+      "center": {
+        "x": 8.5,
+        "y": 10.0
+      },
+      "size": {
+        "x": 1,
+        "y": 20
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 3.0,
+        "y": 9.0
+      },
+      "size": {
+        "x": 4,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 6.0,
+        "y": 16.0
+      },
+      "size": {
+        "x": 4,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 2.5,
+        "y": 23.0
+      },
+      "size": {
+        "x": 3,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 13.5,
+        "y": 13.0
+      },
+      "size": {
+        "x": 1,
+        "y": 12
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 16.5,
+        "y": 18.5
+      },
+      "size": {
+        "x": 5,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 17.5,
+        "y": 6.0
+      },
+      "size": {
+        "x": 1,
+        "y": 12
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 11.0,
+        "y": 10.5
+      },
+      "size": {
+        "x": 2,
+        "y": 3
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 22.0,
+        "y": 11.0
+      },
+      "size": {
+        "x": 4,
+        "y": 2
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 23.5,
+        "y": 20.5
+      },
+      "size": {
+        "x": 1,
+        "y": 11
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 27.5,
+        "y": 5.0
+      },
+      "size": {
+        "x": 1,
+        "y": 10
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 30.5,
+        "y": 9.5
+      },
+      "size": {
+        "x": 5,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 31.5,
+        "y": 17.0
+      },
+      "size": {
+        "x": 1,
+        "y": 8
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 36.5,
+        "y": 13.5
+      },
+      "size": {
+        "x": 9,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 31.5,
+        "y": 23.5
+      },
+      "size": {
+        "x": 1,
+        "y": 5
+      },
+      "type": "gate"
+    },
+    {
+      "center": {
+        "x": 38.5,
+        "y": 19.0
+      },
+      "size": {
+        "x": 3,
+        "y": 4
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 40.0,
+        "y": 24.0
+      },
+      "size": {
+        "x": 4,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": 36.5,
+        "y": 8.5
+      },
+      "size": {
+        "x": 1,
+        "y": 9
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 43.0,
+        "y": 8.5
+      },
+      "size": {
+        "x": 6,
+        "y": 1
+      },
+      "type": "rack"
+    },
+    {
+      "center": {
+        "x": 40.5,
+        "y": 2.0
+      },
+      "size": {
+        "x": 3,
+        "y": 2
+      },
+      "type": "crate"
+    },
+    {
+      "center": {
+        "x": -0.5,
+        "y": 13.0
+      },
+      "size": {
+        "x": 1,
+        "y": 28
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 46.5,
+        "y": 13.0
+      },
+      "size": {
+        "x": 1,
+        "y": 28
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 23.0,
+        "y": -0.5
+      },
+      "size": {
+        "x": 46,
+        "y": 1
+      },
+      "type": "wall"
+    },
+    {
+      "center": {
+        "x": 23.0,
+        "y": 26.5
+      },
+      "size": {
+        "x": 46,
+        "y": 1
+      },
+      "type": "wall"
+    }
+  ],
+  "stations": [
+    {
+      "type": "hide",
+      "position": {
+        "x": 7,
+        "y": 22
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "radio",
+      "position": {
+        "x": 10.5,
+        "y": 22
+      },
+      "guard": 0,
+      "route": [
+        {
+          "x": 11,
+          "y": 21
+        },
+        {
+          "x": 11,
+          "y": 22
+        }
+      ]
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 10.5,
+        "y": 19
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 16,
+        "y": 5
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "switch",
+      "position": {
+        "x": 21,
+        "y": 3
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 26,
+        "y": 14
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 29,
+        "y": 22
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "docs",
+      "position": {
+        "x": 34.5,
+        "y": 16
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "hide",
+      "position": {
+        "x": 43,
+        "y": 18
+      },
+      "guard": -1,
+      "route": []
+    },
+    {
+      "type": "exit",
+      "position": {
+        "x": 44,
+        "y": 2
+      },
+      "guard": -1,
+      "route": []
+    }
+  ],
+  "patrols": [
+    {
+      "points": [
+        {
+          "x": 11,
+          "y": 14
+        },
+        {
+          "x": 11,
+          "y": 21
+        }
+      ],
+      "camera": false,
+      "heading": 0,
+      "sweep": 0,
+      "speed": 0.8,
+      "range": 6,
+      "angle": 80
+    },
+    {
+      "points": [
+        {
+          "x": 22,
+          "y": 7
+        },
+        {
+          "x": 26,
+          "y": 7
+        },
+        {
+          "x": 26,
+          "y": 15
+        },
+        {
+          "x": 26,
+          "y": 7
+        }
+      ],
+      "camera": false,
+      "heading": 0,
+      "sweep": 0,
+      "speed": 0.8,
+      "range": 6,
+      "angle": 70
+    },
+    {
+      "points": [
+        {
+          "x": 36,
+          "y": 22.5
+        }
+      ],
+      "camera": true,
+      "heading": 180,
+      "sweep": 15,
+      "speed": 0.8,
+      "range": 8,
+      "angle": 78
+    },
+    {
+      "points": [
+        {
+          "x": 43,
+          "y": 11
+        },
+        {
+          "x": 43,
+          "y": 22
+        }
+      ],
+      "camera": false,
+      "heading": 0,
+      "sweep": 0,
+      "speed": 0.8,
+      "range": 6,
+      "angle": 68
+    }
+  ]
+}
